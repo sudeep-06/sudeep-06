@@ -101,11 +101,19 @@
 ## 🚀 Featured Projects
 
 <p align="center">
-<a href="https://github.com/sudeep-06/IntHub">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=sudeep-06&repo=IntHub&theme=tokyonight&hide_border=true" alt="IntHub" />
+<a href="[https://github.com/sudeep-06/enterprise-search">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=sudeep-06&repo=enterprise-search&theme=tokyonight&hide_border=true" alt="Enterprice RAG" />
 </a>
-<a href="https://github.com/sudep-06/Scratch-AI">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=sudeep-06&repo=Scratch-AI&theme=tokyonight&hide_border=true" alt="Scratch AI" />
+<a href="https://github.com/sudeep-06/corrective-rag-agent">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=sudeep-06&repo=corrective-rag-agent&theme=tokyonight&hide_border=true" alt="Corrective RAG" />
+</a>
+</p>
+<p align="center">
+<a href="https://github.com/sudeep-06/rag-failure-diagnostics-clinic">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=sudeep-06&repo=rag-failure-diagnostics-clinic&theme=tokyonight&hide_border=true" alt="RAG Diagnostics" />
+</a>
+<a href="https://github.com/sudeep-06/knowledge-graph-rag-citations">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=sudeep-06&repo=knowledge-graph-rag-citations&theme=tokyonight&hide_border=true" alt="Graph RAG" />
 </a>
 </p>
 
