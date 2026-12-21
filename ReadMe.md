@@ -2,6 +2,7 @@
 <div align="center">
 
 # Hi 👋, I'm Sudeep Mallick
+<img width="500" height="456" alt="image" src="https://github.com/user-attachments/assets/810457d3-b4cf-4f5f-876e-6a28647736ca" />
 
 ### Aspiring AI Engineer | Data Analyst | AI/ML Enthusiast
 
