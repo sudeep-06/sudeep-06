@@ -101,8 +101,8 @@
 ## 🚀 Featured Projects
 
 <p align="center">
-<a href="[https://github.com/sudeep-06/enterprise-search">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=sudeep-06&repo=enterprise-search&theme=tokyonight&hide_border=true" alt="Enterprice RAG" />
+<a href="https://github.com/sudeep-06/enterprise-search">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=sudeep-06&repo=enterprise-search&theme=tokyonight&hide_border=true" alt="Enterprise RAG" />
 </a>
 <a href="https://github.com/sudeep-06/corrective-rag-agent">
 <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=sudeep-06&repo=corrective-rag-agent&theme=tokyonight&hide_border=true" alt="Corrective RAG" />
