@@ -18,7 +18,7 @@
 
 ## 👨‍💻 About Me
 
-- 🔭 Currently working on **[IntHub](https://github.com/sudep-06/IntHub)**
+- 🔭 Currently working on **[IntHub](https://github.com/sudeep-06/IntHub)**
 - 🌱 Currently learning **AI Evaluation, RAG Optimization & Observability**
 - 🤖 Exploring **LLMs, Retrieval-Augmented Generation and AI Agents**
 - 👯 Looking to collaborate on **AI/ML and open-source projects**
@@ -67,8 +67,8 @@
 ### GitHub Overview
 
 <p align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sudep-06&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Statistics" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sudep-06&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sudeep-06&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Statistics" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sudeep-06&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages" />
 </p>
 
 ### Contribution Streak
