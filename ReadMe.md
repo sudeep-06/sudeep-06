@@ -1,4 +1,5 @@
 # 💫 About Me:
+<img width="736" height="736" alt="image" src="https://github.com/user-attachments/assets/a874b5d2-1405-4203-917d-1656424cc9e0" />
 
 🔭 I’m currently working on IntHub and AI/ML-based projects<br><br>👯 I’m looking to collaborate on Data Science, Machine Learning and AI projects<br><br>🤝 I’m looking for help with AI Engineering, scalable systems and open-source development<br><br>🌱 I’m currently learning Generative AI, Deep Learning, LLMs and Data Engineering<br><br>💬 Ask me about Python, SQL, Data Science, Machine Learning and building tech products<br><br>⚡ Fun fact: I enjoy turning ambitious ideas into functional products, one project at a time.
 
