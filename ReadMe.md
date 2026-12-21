@@ -1,7 +1,6 @@
-
-<h1 align="center"><img width="398" height="398" alt="image" src="https://github.com/user-attachments/assets/59413847-34b2-4d03-b6b2-fe7a5305f47d" /></h1>
 <h1 align="center">Hi 👋, I'm Sudeep Mallick</h1>
 <h3 align="center">A Aspired AI Engineer and Analyst</h3>
+<h1 align="center"><img width="398" height="398" alt="image" src="https://github.com/user-attachments/assets/59413847-34b2-4d03-b6b2-fe7a5305f47d" /></h1>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=sudep-06&label=Profile%20views&color=0e75b6&style=flat" alt="sudep-06" /> </p>
 
