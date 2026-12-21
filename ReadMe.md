@@ -1,33 +1,164 @@
-<h1 align="center">Hi 👋, I'm Sudeep Mallick</h1>
-<h3 align="center">A Aspired AI Engineer and Analyst</h3>
 <h1 align="center"><img width="398" height="398" alt="image" src="https://github.com/user-attachments/assets/59413847-34b2-4d03-b6b2-fe7a5305f47d" /></h1>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=sudep-06&label=Profile%20views&color=0e75b6&style=flat" alt="sudep-06" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=sudep-06" alt="sudep-06" /></a> </p>
 
-- 🔭 I’m currently working on [IntHub](https://github.com/sudeep-06/IntHub)
+\<div align="center">
 
-- 🌱 I’m currently learning **Evaluation & Observability**
+# Sudeep Mallick
 
-- 👯 I’m looking to collaborate on [making an AI](https://github.com/sudeep-06/Scratch-AI)
+### Aspiring AI Engineer | Data Scientist | AI Systems Developer
+<h1 align="center"><img width="398" height="398" alt="image" src="https://github.com/user-attachments/assets/59413847-34b2-4d03-b6b2-fe7a5305f47d" /></h1>
 
-- 🤝 I’m looking for help with [IntHub](https://github.com/sudeep-06/IntHub)
+Building intelligent systems, experimenting with LLMs, and turning ideas into practical products.
 
-- 📫 How to reach me **mallicksudeep394@gmail.com**
 
-- ⚡ Fun fact **I am a weeb**
+\
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/sudeep-mallick10" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="sudeep-mallick10" height="30" width="40" /></a>
-<a href="https://kaggle.com/mallicksudeep06" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="mallicksudeep06" height="30" width="40" /></a>
-<a href="https://instagram.com/sudeepsweats_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="sudeepsweats_" height="30" width="40" /></a>
-</p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://d3js.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/d3js/d3js-original.svg" alt="d3js" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.elastic.co" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/elastic/elastic-icon.svg" alt="elasticsearch" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://www.framer.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/framer/framer-icon.svg" alt="framer" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://graphql.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://zapier.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/zapier/zapier-icon.svg" alt="zapier" width="40" height="40"/> </a> </p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=sudep-06&show_icons=true&locale=en&layout=compact" alt="sudeep-06" /></p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=sudep-06&show_icons=true&locale=en" alt="sudeep-06" /></p>
+\</div>
+
+---
+
+## `$ whoami`
+
+```python
+class SudeepMallick:
+    def __init__(self):
+        self.role = "Aspiring AI Engineer"
+        self.interests = [
+            "Artificial Intelligence",
+            "Machine Learning",
+            "LLMs & RAG Systems",
+            "AI Evaluation & Observability",
+            "Data Science"
+        ]
+        self.current_focus = "Building reliable AI applications"
+        self.fun_fact = "Anime enthusiast ⚡"
+
+    def ambition(self):
+        return "Build products that solve real-world problems."
+
+me = SudeepMallick()
+```
+
+- 🔭 Currently building [**IntHub**](https://github.com/udaysharmadev/IntHub)
+- 🌱 Exploring **RAG optimization, Evaluation & Observability**
+- 🤖 Experimenting with **LLMs, AI agents and intelligent systems**
+- 👯 Open to collaborating on **AI/ML and open-source projects**
+- 💡 Interested in building products from scratch
+- ⚡ Fun fact: Anime is my thing!
+
+---
+
+## `$ tech_stack`
+
+**Languages**
+
+
+
+\
+
+
+**AI / Machine Learning**
+
+
+
+
+\
+
+
+**Backend / Database**
+
+
+
+
+
+\
+
+
+**Tools / Deployment**
+
+
+
+
+
+\
+
+
+---
+
+## `$ github_analytics`
+
+### Overall GitHub Statistics
+
+\<p align="center">   \<img width="49%" src="[https://github-stats-extended.vercel.app/api?username=udaysharmadev&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-stats-extended.vercel.app/api?username=udaysharmadev\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" alt="GitHub Statistics" />   \<img width="49%" src="[https://github-stats-extended.vercel.app/api/top-langs/?username=udaysharmadev&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-stats-extended.vercel.app/api/top-langs/?username=udaysharmadev\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" alt="Most Used Languages" /> \</p>
+
+### Contribution Streak
+
+\<p align="center">
+&#x20; \<img width="70%" src="[https://streak-stats.demolab.com?user=udaysharmadev&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=udaysharmadev\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak" />
+\</p>
+
+### Repository Overview
+
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/udaysharmadev&query=$.public_repos&label=Public%20Repositories&logo=github&color=blue&style=for-the-badge](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/udaysharmadev\&query=$.public_repos\&label=Public%20Repositories\&logo=github\&color=blue\&style=for-the-badge)" alt="Total Public Repositories" />
+\</p>
+
+### Contribution Activity Graph
+
+\<p align="center">
+&#x20; \<img width="100%" src="[https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=udaysharmadev&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=udaysharmadev\&theme=tokyonight)" alt="Contribution Activity Graph" />
+\</p>
+
+### Contribution Heatmap
+
+\<p align="center">   \<img width="100%" src="[https://ghchart.rshah.org/0e75b6/udaysharmadev](https://ghchart.rshah.org/0e75b6/udaysharmadev)" alt="GitHub Contribution Heatmap" /> \</p>
+
+### Productive Time
+
+\<p align="center">
+&#x20; \<img width="49%" src="[https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=udaysharmadev&theme=tokyonight&utcOffset=5.5](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=udaysharmadev\&theme=tokyonight\&utcOffset=5.5)" alt="Productive Coding Time" />
+&#x20; \<img width="49%" src="[https://github-profile-summary-cards.vercel.app/api/cards/stats?username=udaysharmadev&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=udaysharmadev\&theme=tokyonight)" alt="GitHub Summary Statistics" />
+\</p>
+
+---
+
+## `$ featured_projects`
+
+### Projects I'm Building
+
+\<p align="center">
+&#x20; \<a href="[https://github.com/udaysharmadev/IntHub](https://github.com/udaysharmadev/IntHub)">
+&#x20;   \<img width="49%" src="[https://github-stats-extended.vercel.app/api/pin/?username=udaysharmadev&repo=IntHub&theme=tokyonight&hide_border=true](https://github-stats-extended.vercel.app/api/pin/?username=udaysharmadev\&repo=IntHub\&theme=tokyonight\&hide_border=true)" alt="IntHub Repository" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/udaysharmadev/Scratch-AI](https://github.com/udaysharmadev/Scratch-AI)">
+&#x20;   \<img width="49%" src="[https://github-stats-extended.vercel.app/api/pin/?username=udaysharmadev&repo=Scratch-AI&theme=tokyonight&hide_border=true](https://github-stats-extended.vercel.app/api/pin/?username=udaysharmadev\&repo=Scratch-AI\&theme=tokyonight\&hide_border=true)" alt="Scratch AI Repository" />
+&#x20; \</a>
+\</p>
+
+**More projects:** [Explore all my repositories →](https://github.com/udaysharmadev?tab=repositories)
+
+---
+
+## `$ github_trophies`
+
+\<p align="center">
+&#x20; \<img width="100%" src="[https://github-trophies.vercel.app/?username=udaysharmadev&theme=tokyonight&no-frame=true&row=1&column=6](https://github-trophies.vercel.app/?username=udaysharmadev\&theme=tokyonight\&no-frame=true\&row=1\&column=6)" alt="GitHub Trophies" />
+\</p>
+
+---
+
+## `$ connect_with_me`
+
+\<p align="center">   \<a href="mailto\:mallicksudeep394\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://linkedin.com/in/sudeep-mallick10](https://linkedin.com/in/sudeep-mallick10)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://kaggle.com/mallicksudeep06](https://kaggle.com/mallicksudeep06)">     \<img src="[https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge\&logo=kaggle\&logoColor=white)" />   \</a>   \<a href="[https://instagram.com/sudeepsweats\_](https://instagram.com/sudeepsweats_)">     \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />   \</a> \</p>
+
+\<div align="center">
+
+### "Building, breaking, learning, and building again."
+
+⭐ Feel free to explore my repositories and collaborate!
+
+\</div>
