@@ -92,8 +92,8 @@
 ### Productive Time & Statistics
 
 <p align="center">
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sudep-06&theme=tokyonight&utcOffset=5.5" alt="Productive Time" />
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sudep-06&theme=tokyonight" alt="GitHub Summary" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sudeep-06&theme=tokyonight&utcOffset=5.5" alt="Productive Time" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sudeep-06&theme=tokyonight" alt="GitHub Summary" />
 </p>
 
 ---
@@ -101,16 +101,16 @@
 ## 🚀 Featured Projects
 
 <p align="center">
-<a href="https://github.com/sudep-06/IntHub">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=sudep-06&repo=IntHub&theme=tokyonight&hide_border=true" alt="IntHub" />
+<a href="https://github.com/sudeep-06/IntHub">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=sudeep-06&repo=IntHub&theme=tokyonight&hide_border=true" alt="IntHub" />
 </a>
 <a href="https://github.com/sudep-06/Scratch-AI">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=sudep-06&repo=Scratch-AI&theme=tokyonight&hide_border=true" alt="Scratch AI" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=sudeep-06&repo=Scratch-AI&theme=tokyonight&hide_border=true" alt="Scratch AI" />
 </a>
 </p>
 
 <p align="center">
-<a href="https://github.com/sudep-06?tab=repositories">
+<a href="https://github.com/sudeep-06?tab=repositories">
 <img src="https://img.shields.io/badge/Explore%20All%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 </p>
@@ -120,7 +120,7 @@
 ## 🏆 GitHub Achievements
 
 <p align="center">
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=sudep-06&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1&column=6" alt="GitHub Trophies" />
+<img width="100%" src="https://github-profile-trophy.vercel.app/?username=sudeep-06&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1&column=6" alt="GitHub Trophies" />
 </p>
 
 ---
