@@ -74,19 +74,19 @@
 ### Contribution Streak
 
 <p align="center">
-<img width="70%" src="https://streak-stats.demolab.com?user=sudep-06&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+<img width="70%" src="https://streak-stats.demolab.com?user=sudeep-06&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
 </p>
 
 ### Contribution Activity Graph
 
 <p align="center">
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sudep-06&theme=tokyonight" alt="GitHub Contribution Activity" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sudeep-06&theme=tokyonight" alt="GitHub Contribution Activity" />
 </p>
 
 ### Contribution Heatmap
 
 <p align="center">
-<img width="100%" src="https://ghchart.rshah.org/0e75b6/sudep-06" alt="GitHub Contribution Heatmap" />
+<img width="100%" src="https://ghchart.rshah.org/0e75b6/sudeep-06" alt="GitHub Contribution Heatmap" />
 </p>
 
 ### Productive Time & Statistics
